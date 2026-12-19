@@ -20,7 +20,7 @@ export const colors = {
   hairlineSoft: '#f0efed',
   hairlineStrong: '#d6d3d1',
 
-  canvas: '#f5f5f5',
+  canvas: '#f4f0ed',
   canvasSoft: '#fafafa',
   canvasDeep: '#0c0a09',
   surfaceCard: '#ffffff',

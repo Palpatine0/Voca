@@ -12,11 +12,11 @@ interface GradientOrbProps {
 }
 
 const ORB_COLORS: Record<OrbVariant, [string, string]> = {
-  mint: [colors.gradientMint, '#f5f5f500'],
-  peach: [colors.gradientPeach, '#f5f5f500'],
-  lavender: [colors.gradientLavender, '#f5f5f500'],
-  sky: [colors.gradientSky, '#f5f5f500'],
-  rose: [colors.gradientRose, '#f5f5f500'],
+  mint: [colors.gradientMint, `${colors.canvas}00`],
+  peach: [colors.gradientPeach, `${colors.canvas}00`],
+  lavender: [colors.gradientLavender, `${colors.canvas}00`],
+  sky: [colors.gradientSky, `${colors.canvas}00`],
+  rose: [colors.gradientRose, `${colors.canvas}00`],
 };
 
 export function GradientOrb({ variant = 'mint', size = 200, style }: GradientOrbProps) {
